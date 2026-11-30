@@ -1,5 +1,41 @@
 ### Week 11 — Nov 23
 
+### Week 11 — Nov 29
+
+**Main user story:** 
+As a beginner learning Chinese tea brewing, I want to follow a step-by-step tea brewing guide so that I can confidently prepare tea on my own.
+
+**Live page:** 
+https://yunqiqi425.github.io/f26-nyu-project-Yunqi-Zhao/
+
+**Punch list results**
+**-Must-ship items finished:**
+-CTA buttons which allow users to click and enter the section
+-Arrows and instructive descriptions such as "Next" to tell users what to expect and how to get into that state
+-Video and image backgrounds that give users vibes even though they do not understand the language.
+
+**-Items I cut, and why:**
+-Criterion 3 is not necessary since it is for beginner, simple steps are easier to start and follow. I may do it if I have more time.
+-I don’t think it needs more descriptions for the CTA buttons since it does’t matter if the viewer knows whether the brewing learning is in steps or not.
+
+**What my user test showed:** What did your tester struggle with, and what did you change because of it?
+My tester went through smoothly and surprised by the website. The only thing is the website looks shorter on her screen, and at first she did not notice the CTA button. So I moved the CTA buttons upward to prevent viewing from missing it.
+
+**What changed since my Week 4 mockup, and why.**
+I did not have step count or steps originally, but it clear shows how many steps in total and how many left for viewer to track.
+
+**The hardest problem this semester, and how I solved it:**
+I have no related knowledge about coding and this is the first I built my website step by step. The hardest problem is although my website looks simple, the coding sometimes is more complicated than websites in normal style. Some codes are more than what I’ve learnt in class. It’s good now I can ask AI instead of searching for YouTube videos.
+
+**What I'd build next if I had more time:**
+The other two sections and let the website direct to the landing page when clicking the logo.
+
+**AI use:**
+1.Used AI to interpret assignment requirements
+2.Used AI to help debug issues and understand why certain elements or sections were not displaying correctly.
+
+
+
 - **USER STORY AUDIT** -
 
 **Mian story:**

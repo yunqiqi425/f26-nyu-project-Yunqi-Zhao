@@ -791,15 +791,17 @@ html {
 
 /* Search form */
 #search-form {
+  position: relative;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   width: 100%;
   gap: 24px;
 }
 
 /* Search input group */
 .search-field {
-  flex: 1;
+  flex: none;
+  width: 96%;
   min-width: 0;
 }
 
@@ -847,6 +849,10 @@ html {
 
 /* Close search button */
 #search-close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+
   background: transparent;
   border: none;
   color: var(--color-primary);
@@ -855,5 +861,4 @@ html {
   cursor: pointer;
   padding: 0;
   line-height: 1;
-  transform: translateX(-35px);
 }

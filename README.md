@@ -52,17 +52,17 @@ She said she did not expect the brewing guide was step-by-step, which is great, 
 
 - **PUNCH LIST** -
 
-**MUST SHIP** (aim for 3–5 items; note where each came from: story audit or user test)
--CTA buttons which allow users to click and enter the section
--Arrows and instructive descriptions such as "Next" to tell users what to expect and how to get into that state
--Video and image backgrounds that give users vibes even though they do not understand the language.
+**MUST SHIP** 
+-✅CTA buttons which allow users to click and enter the section
+-✅Arrows and instructive descriptions such as "Next" to tell users what to expect and how to get into that state
+-✅Video and image backgrounds that give users vibes even though they do not understand the language.
 
 **NICE TO HAVE**
--Step tracking that count and shows how many steps being finished
--Search function which allow them to type in keywords to direct to the section
+-✅Step tracking that count and shows how many steps being finished
+-✅Search function which allow them to type in keywords to direct to the section
 
 **CUT**
--Criterion 3 is not necessary since it is for beginner, I may do it if I have more time.
+-✅Criterion 3 is not necessary since it is for beginner, I may do it if I have more time.
 
 ### Week 10 — Nov 22
 

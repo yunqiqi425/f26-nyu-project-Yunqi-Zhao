@@ -93,6 +93,7 @@ header nav button {
   color: inherit;
   cursor: pointer;
 }
+
 header,
 header nav {
   border: none;
@@ -191,7 +192,7 @@ header {
 .hero-column .cta-link {
   display: inline-block;
   position: relative;
-  top: 175px;
+  top: 150px;
 
   margin: 0;
   padding: calc(var(--space-unit) * 2) 0;

@@ -19,7 +19,7 @@ Notes:Landing page have cta bottons for clicking to enter each section; brewing 
 
 **Criterion 3:**
 Users can progress from beginner-level brewing to more advanced techniques.
-Status (🟡):
+Status (cut):
 Notes:The section shows basic brewing steps, but no more advanced techniques but it has search function to direct from landing page.
 
 - **USER TEST NOTES** -

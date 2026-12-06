@@ -832,6 +832,11 @@ html {
   
 }
 
+/* Highlight the underline when the user enters text */
+.search-panel.has-search #search-input {
+  border-bottom-color: var(--color-primary);
+}
+
 /* Search error message */
 #search-message {
   margin-top: 10px;

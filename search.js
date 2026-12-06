@@ -21,7 +21,7 @@ let searchText = "";
 let searchOpen = false;
 let searchInvalid = false;
 
-// Check search input
+// Does the text contain anything besides spaces? Returns true or false.
 function hasSearchText(text) {
   return text.trim().length > 0;
 }

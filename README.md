@@ -1,11 +1,9 @@
-### Week 11 — Nov 23
-
 ### Week 11 — Nov 29
 
-**Main user story:** 
+**Main user story:**
 As a beginner learning Chinese tea brewing, I want to follow a step-by-step tea brewing guide so that I can confidently prepare tea on my own.
 
-**Live page:** 
+**Live page:**
 https://yunqiqi425.github.io/f26-nyu-project-Yunqi-Zhao/
 
 **Punch list results**
@@ -33,8 +31,6 @@ The other two sections and let the website direct to the landing page when click
 **AI use:**
 1.Used AI to interpret assignment requirements
 2.Used AI to help debug issues and understand why certain elements or sections were not displaying correctly.
-
-
 
 - **USER STORY AUDIT** -
 
@@ -88,7 +84,7 @@ She said she did not expect the brewing guide was step-by-step, which is great, 
 
 - **PUNCH LIST** -
 
-**MUST SHIP** 
+**MUST SHIP**
 -✅CTA buttons which allow users to click and enter the section
 -✅Arrows and instructive descriptions such as "Next" to tell users what to expect and how to get into that state
 -✅Video and image backgrounds that give users vibes even though they do not understand the language.

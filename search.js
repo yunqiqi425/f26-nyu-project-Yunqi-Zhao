@@ -26,8 +26,8 @@ function hasSearchText(text) {
   return text.trim().length > 0;
 }
 
-// Render search
-function render() {
+// Render search panel
+function renderSearch() {
   searchPanel.hidden = !searchOpen;
   searchPanel.classList.toggle("has-search", hasSearchText(searchText));
   searchMessage.hidden = !searchInvalid;
@@ -37,20 +37,20 @@ function render() {
 // Open search panel
 searchToggle.addEventListener("click", () => {
   searchOpen = true;
-  render();
+  renderSearch();
 });
 
 // Close search panel
 searchClose.addEventListener("click", () => {
   searchOpen = false;
-  render();
+  renderSearch();
 });
 
 // Update search state
 searchInput.addEventListener("input", (event) => {
   searchText = event.target.value;
   searchInvalid = false;
-  render();
+  renderSearch();
 });
 
 // Check search submission
@@ -58,6 +58,6 @@ searchForm.addEventListener("submit", (event) => {
   if (!hasSearchText(searchText)) {
     event.preventDefault();
     searchInvalid = true;
-    render();
+    renderSearch();
   }
 });

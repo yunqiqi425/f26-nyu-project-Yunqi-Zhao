@@ -25,7 +25,7 @@
         <span>Account</span>
 
       <!-- SEARCH BUTTON -->
-      <button type="button" aria-label="Search">
+      <button type="button" id="search-toggle" aria-label="Search">
         Search
       </button>
 
@@ -45,6 +45,41 @@
 
     </nav>
   </header>
+
+  <!-- Search panel -->
+  <div class="search-panel" id="search-panel" hidden>
+  <form action="brew.html" method="GET" id="search-form">
+
+    <!-- Search input group -->
+    <div class="search-field">
+
+      <!-- Search input -->
+      <label for="search-input" class="visually-hidden">
+        Search tea culture
+      </label>
+
+      <input
+        type="text"
+        id="search-input"
+        name="search"
+        placeholder="Search"
+        autocomplete="off"
+      >
+
+      <!-- Search message -->
+      <p id="search-message" hidden>
+        Type a word, like oolong or teapot, then press Enter.
+      </p>
+
+    </div>
+
+    <!-- Close search panel -->
+    <button type="button" id="search-close" aria-label="Close search">
+      ×
+    </button>
+
+  </form>
+  </div>
 
     <!-- BREW YOUR FIRST CUP HERO -->
     <main>
@@ -160,6 +195,7 @@
       </section>
       
     </main>
+    <script src="script.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
